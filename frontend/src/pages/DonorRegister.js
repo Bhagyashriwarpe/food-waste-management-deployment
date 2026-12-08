@@ -40,7 +40,7 @@ function DonorRegister() {
         try {
 
             const response = await fetch(
-                "http://localhost:8080/api/users/register",
+                `${process.env.REACT_APP_API_URL || "http://localhost:8080/api"}/users/register`,
                 {
                     method: "POST",
                     headers: {
