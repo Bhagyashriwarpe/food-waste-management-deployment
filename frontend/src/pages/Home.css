@@ -1,0 +1,296 @@
+.home {
+    width: 100%;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+    height: 500px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("../assets/images/hero-food.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding-left: 80px;
+}
+
+
+.hero-content {
+    color: white;
+    max-width: 650px;
+}
+
+
+.hero-content h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    font-weight: bold;
+}
+
+
+.hero-content p {
+    margin-top: 20px;
+
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.hero-buttons {
+    margin-top: 30px;
+
+    display: flex;
+    gap: 20px;
+}
+
+
+.primary-btn,
+.secondary-btn {
+    padding: 14px 30px;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.primary-btn {
+    background: #2E7D32;
+    color: white;
+}
+
+
+.primary-btn:hover {
+    background: #1B5E20;
+}
+
+
+.secondary-btn {
+    background: white;
+    color: #2E7D32;
+}
+
+
+.secondary-btn:hover {
+    background: #C8E6C9;
+}
+
+
+/* ================= FEATURES SECTION ================= */
+
+.features {
+    width: 100%;
+
+    padding: 60px 40px;
+
+    background: #f7fbf8;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+}
+
+
+/* ================= WHAT WE DO HEADING ================= */
+
+.features h2 {
+    width: 100%;
+
+    margin: 0 0 40px 0;
+
+    text-align: center;
+
+    font-size: 36px;
+    color: #2E7D32;
+}
+
+
+/* ================= THREE FEATURE CARDS ================= */
+
+.feature-container {
+    width: 100%;
+    max-width: 1200px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: stretch;
+
+    gap: 30px;
+
+    margin: 0 auto;
+}
+
+
+/* ================= FEATURE CARD ================= */
+
+.feature-card {
+    width: 300px;
+    min-height: 190px;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    background: white;
+
+    border: 1px solid #dcece3;
+
+    box-shadow:
+        0 5px 15px rgba(65, 120, 90, 0.10);
+
+    transition: 0.3s;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+.feature-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 10px 25px rgba(65, 120, 90, 0.15);
+}
+
+
+/* ================= CARD HEADING ================= */
+
+.feature-card h3 {
+    color: #2E7D32;
+
+    font-size: 24px;
+
+    margin: 0;
+}
+
+
+/* ================= CARD TEXT ================= */
+
+.feature-card p {
+    margin-top: 15px;
+
+    font-size: 17px;
+
+    line-height: 1.5;
+
+    color: #555;
+}
+
+
+/* ================= STATISTICS SECTION ================= */
+
+.stats {
+    background: #2E7D32;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 100px;
+
+    padding: 45px;
+
+    color: white;
+}
+
+
+.stat-box {
+    text-align: center;
+}
+
+
+.stat-box h2 {
+    font-size: 42px;
+
+    margin: 0;
+}
+
+
+.stat-box p {
+    font-size: 18px;
+
+    margin-top: 10px;
+}
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 900px) {
+
+    /* HERO */
+
+    .hero {
+        padding-left: 30px;
+
+        height: 450px;
+    }
+
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+
+
+    /* FEATURES */
+
+    .features {
+        padding: 50px 20px;
+    }
+
+
+    .features h2 {
+        font-size: 32px;
+
+        margin-bottom: 30px;
+    }
+
+
+    .feature-container {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 20px;
+    }
+
+
+    .feature-card {
+        width: 90%;
+
+        max-width: 350px;
+    }
+
+
+    /* STATISTICS */
+
+    .stats {
+        flex-direction: column;
+
+        gap: 30px;
+    }
+}

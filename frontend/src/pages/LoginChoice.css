@@ -1,0 +1,86 @@
+.login-choice{
+
+    text-align:center;
+
+    padding:60px;
+
+}
+
+
+.login-choice h1{
+
+    color:#2E7D32;
+
+    font-size:40px;
+
+}
+
+
+.login-choice p{
+
+    font-size:18px;
+
+}
+
+
+
+.login-cards{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    margin-top:50px;
+
+}
+
+
+
+.login-card{
+
+    width:280px;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,0.15);
+
+}
+
+
+
+.login-card h2{
+
+    color:#2E7D32;
+
+}
+
+
+
+.login-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:12px 25px;
+
+    background:#2E7D32;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+}
+
+
+.login-btn:hover{
+
+    background:#1B5E20;
+
+}

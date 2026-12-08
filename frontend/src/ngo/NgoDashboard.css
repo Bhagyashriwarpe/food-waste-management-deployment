@@ -1,0 +1,544 @@
+/* =========================================================
+   NGO DASHBOARD
+   ========================================================= */
+
+.ngo-dashboard {
+
+    width: 90%;
+    margin: 40px auto;
+
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.ngo-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+
+}
+
+
+/* =========================================================
+   LOGOUT BUTTON
+   ========================================================= */
+
+.logout-btn {
+
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+
+}
+
+.logout-btn:hover {
+
+    background: #bb2d3b;
+
+}
+
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.ngo-cards {
+
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+
+}
+
+.ngo-card {
+
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .1);
+
+}
+
+.ngo-card h2 {
+
+    color: #28a745;
+    font-size: 35px;
+    margin: 0 0 10px;
+
+}
+
+.ngo-card p {
+
+    color: #555;
+    margin: 0;
+
+}
+
+
+/* =========================================================
+   SECTION TITLE
+   ========================================================= */
+
+.section-title {
+
+    margin: 30px 0 15px;
+    color: #333;
+
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+
+}
+
+table th {
+
+    background: #28a745;
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-size: 15px;
+
+}
+
+table td {
+
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle;
+
+}
+
+table tr:hover {
+
+    background: #f5f5f5;
+
+}
+
+
+/* =========================================================
+   REQUEST FOOD BUTTON
+   ========================================================= */
+
+.accept-btn {
+
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+
+}
+
+.accept-btn:hover {
+
+    background: #218838;
+
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.status {
+
+    background: #d4edda;
+    color: #155724;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-block;
+
+}
+
+
+/* =========================================================
+   FEEDBACK RATING
+   ========================================================= */
+
+.rating {
+
+    color: #f5a623;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   FEEDBACK COMMENT
+   ========================================================= */
+
+.feedback-comment {
+
+    max-width: 350px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+
+}
+
+
+/* =========================================================
+   FEEDBACK DATE
+   ========================================================= */
+
+.feedback-date {
+
+    white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   REQUEST POPUP
+   ========================================================= */
+
+.request-overlay {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.45);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+
+}
+
+
+/* =========================================================
+   REQUEST POPUP BOX
+   ========================================================= */
+
+.request-popup {
+
+    width: 420px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+
+    position: relative;
+
+    box-sizing: border-box;
+
+}
+
+
+/* =========================================================
+   POPUP TITLE
+   ========================================================= */
+
+.request-popup h2 {
+
+    margin-top: 0;
+    margin-bottom: 20px;
+
+    text-align: center;
+
+    color: #173f35;
+
+}
+
+
+/* =========================================================
+   FOOD NAME
+   ========================================================= */
+
+.popup-food {
+
+    font-size: 16px;
+
+    margin-bottom: 12px;
+
+    color: #333;
+
+}
+
+
+/* =========================================================
+   AVAILABLE QUANTITY
+   ========================================================= */
+
+.available-text {
+
+    margin-bottom: 20px;
+
+    color: #555;
+
+}
+
+
+/* =========================================================
+   CLOSE BUTTON
+   ========================================================= */
+
+.close-popup {
+
+    position: absolute;
+
+    right: 15px;
+    top: 10px;
+
+    border: none;
+
+    background: none;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    color: #777;
+
+    line-height: 1;
+
+}
+
+.close-popup:hover {
+
+    color: #222;
+
+}
+
+
+/* =========================================================
+   POPUP LABEL
+   ========================================================= */
+
+.request-popup label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+
+    color: #333;
+
+}
+
+
+/* =========================================================
+   QUANTITY INPUT
+   ========================================================= */
+
+.request-popup input {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+
+    margin-bottom: 25px;
+
+}
+
+.request-popup input:focus {
+
+    outline: none;
+
+    border-color: #173f35;
+
+    box-shadow: 0 0 0 2px rgba(23, 63, 53, 0.1);
+
+}
+
+
+/* =========================================================
+   POPUP BUTTON CONTAINER
+   ========================================================= */
+
+.popup-buttons {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+}
+
+
+/* =========================================================
+   POPUP BUTTONS
+   ========================================================= */
+
+.cancel-btn,
+.send-request-btn {
+
+    padding: 10px 18px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+/* =========================================================
+   CANCEL BUTTON
+   ========================================================= */
+
+.cancel-btn {
+
+    background: #eee;
+
+    color: #333;
+
+}
+
+.cancel-btn:hover {
+
+    background: #ddd;
+
+}
+
+
+/* =========================================================
+   SEND REQUEST BUTTON
+   ========================================================= */
+
+.send-request-btn {
+
+    background: #173f35;
+
+    color: white;
+
+}
+
+.send-request-btn:hover {
+
+    background: #0f2d26;
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .ngo-dashboard {
+
+        width: 95%;
+        margin: 25px auto;
+
+    }
+
+
+    .ngo-header {
+
+        flex-direction: column;
+
+        gap: 20px;
+
+        align-items: flex-start;
+
+    }
+
+
+    .logout-btn {
+
+        align-self: flex-end;
+
+    }
+
+
+    .ngo-cards {
+
+        flex-direction: column;
+
+    }
+
+
+    table {
+
+        display: block;
+
+        overflow-x: auto;
+
+        white-space: nowrap;
+
+    }
+
+
+    table th,
+    table td {
+
+        padding: 10px;
+
+    }
+
+
+    .request-popup {
+
+        width: 90%;
+
+        max-width: 420px;
+
+        padding: 25px;
+
+    }
+
+
+    .rating {
+
+        font-size: 18px;
+
+    }
+
+}

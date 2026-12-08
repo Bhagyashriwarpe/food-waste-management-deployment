@@ -1,0 +1,134 @@
+.add-donation-container{
+
+    width:450px;
+
+    margin:50px auto;
+
+    padding:30px;
+
+    background:white;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+
+}
+
+
+.add-donation-container h1{
+
+    text-align:center;
+
+    color:#2e7d32;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.donation-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+
+.donation-form input{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+
+
+.donation-form input:focus{
+
+    border-color:#2e7d32;
+
+}
+
+
+
+.donation-form button{
+
+    padding:12px;
+
+    background:#2e7d32;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+.donation-form button:hover{
+
+    background:#1b5e20;
+
+}
+
+.donation-form label{
+
+font-weight:600;
+
+color:#333;
+
+}
+
+
+
+.quantity-section{
+
+display:flex;
+
+gap:10px;
+
+}
+
+
+
+.quantity-section input{
+
+flex:2;
+
+}
+
+
+
+.quantity-section select{
+
+flex:1;
+
+padding:12px;
+
+border-radius:8px;
+
+border:1px solid #ccc;
+
+font-size:16px;
+
+}
